@@ -1,9 +1,6 @@
-# Test Cases – Customer Query Classification
+# Test Cases: Customer Query Classification
 
-## Objective
-Test whether the prompt correctly classifies customer queries into the predefined categories.
-
-## Test Cases
+Use the same test cases to evaluate both Prompt A and Prompt B.
 
 | No. | Customer Query | Expected Output |
 |---|---|---|
@@ -17,7 +14,11 @@ Test whether the prompt correctly classifies customer queries into the predefine
 | 8 | I cannot log in to my account. | Account |
 | 9 | What is the capital of India? | Unknown |
 
-## Evaluation
-Compare the output of the original prompt and the improved prompt with the expected output.
+## Testing Instructions
+1. Give each customer query to Prompt A.
+2. Record the output.
+3. Give the same query to Prompt B.
+4. Record the output.
+5. Compare both outputs with the expected output.
 
-A result is correct if it matches the expected category exactly.
+Both prompts should be tested using the same queries for a fair comparison.
