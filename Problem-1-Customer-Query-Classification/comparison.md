@@ -1,31 +1,33 @@
-# Prompt Comparison – Customer Query Classification
+# Comparison: Prompt A vs Prompt B
 
 ## Objective
-Compare the original prompt with the improved prompt using the same test cases.
+To compare the performance of the original prompt and the improved prompt for Customer Query Classification.
 
-## Comparison Table
+## Prompts Used
+- **Prompt A:** Original prompt without instructor guidelines.
+- **Prompt B:** Improved prompt using instructor guidelines.
 
-| No. | Expected Output | Original Prompt Output | Improved Prompt Output |
+## Evaluation Method
+Both prompts are tested using the same 9 customer queries.
+
+The output of each prompt is compared with the expected output.
+
+## Results
+
+| No. | Expected Output | Prompt A Output | Prompt B Output |
 |---|---|---|---|
-| 1 | Delivery | Not tested | Not tested |
-| 2 | Shipping | Not tested | Not tested |
-| 3 | Refund | Not tested | Not tested |
-| 4 | Payment | Not tested | Not tested |
-| 5 | Cancellation | Not tested | Not tested |
-| 6 | Defect | Not tested | Not tested |
-| 7 | Return | Not tested | Not tested |
-| 8 | Account | Not tested | Not tested |
-| 9 | Unknown | Not tested | Not tested |
+| 1 | Delivery | | |
+| 2 | Shipping | | |
+| 3 | Refund | | |
+| 4 | Payment | | |
+| 5 | Cancellation | | |
+| 6 | Defect | | |
+| 7 | Return | | |
+| 8 | Account | | |
+| 9 | Unknown | | |
 
-## Evaluation Criteria
-- Classification accuracy
-- Correct output format
-- Consistency
-- Whether the prompt follows the required instructions
-
-## Accuracy Calculation
-
-Accuracy = (Number of Correct Outputs / Total Test Cases) × 100
+## Observations
+To be completed after testing both prompts.
 
 ## Conclusion
-The comparison will be completed after testing both prompts with the same 9 test cases.
+To be completed after comparing the results of Prompt A and Prompt B.
