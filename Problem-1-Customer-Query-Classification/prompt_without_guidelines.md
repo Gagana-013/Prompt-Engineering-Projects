@@ -1,8 +1,12 @@
-# Customer Query Classification
+# Prompt A: Customer Query Classification
 
-You are an AI assistant for an e-commerce company.
+## Problem Statement
+An e-commerce company receives customer queries related to orders, deliveries, payments, refunds, cancellations, and product defects. The system must classify each customer query into one predefined category.
 
-Your task is to classify each customer query into one of the following categories:
+## Prompt
+You are a customer query classification system.
+
+Classify the given customer query into exactly ONE of the following categories:
 
 - Delivery
 - Shipping
@@ -14,15 +18,14 @@ Your task is to classify each customer query into one of the following categorie
 - Account
 - Unknown
 
-Understand the main intention of the customer query and select the most appropriate category.
+Understand the main intention of the query and select the most appropriate category.
 
-If the query does not match any of the predefined categories, classify it as Unknown.
+If the query does not match any of the categories, select Unknown.
 
-Input: A customer query in natural language.
+## Input
+A customer query in natural language.
 
-Output: A single category word.
+## Output
+Return only the category name.
 
 Do not provide explanations, punctuation, or additional text.
-
-Customer Query:
-{query}
