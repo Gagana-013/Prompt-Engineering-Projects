@@ -262,4 +262,196 @@ A university uses an AI assistant to evaluate scholarship applications based on 
 |---|---|
 | Score: 90%, Income: ₹2,50,000 | ELIGIBLE |
 | Score: 80%, Income: ₹2,00,000 | NOT_ELIGIBLE |
-| Score: 95%, Income
+| Score: 95%, Income: ₹4,00,000 | NOT_ELIGIBLE |
+| Score: 90%, Income: ₹2,00,000 | ELIGIBLE |
+| Score: 90%, Income not provided | INSUFFICIENT_DATA |
+| Score not provided, Income: ₹2,00,000 | INSUFFICIENT_DATA |
+| Score and income not provided | INSUFFICIENT_DATA |
+
+## Constraints
+
+1. Apply only the specified eligibility criteria.
+2. Never assume missing values.
+3. If either required value is missing, return INSUFFICIENT_DATA.
+4. Return exactly one label: ELIGIBLE, NOT_ELIGIBLE, or INSUFFICIENT_DATA.
+
+---
+
+# Problem 7: Medical Triage Classification
+
+## Problem Statement
+
+A healthcare organization wants to develop an AI assistant that classifies patient symptoms into urgency levels to help determine how quickly medical attention is needed.
+
+The task is to design a prompt that analyzes the patient's symptoms and assigns an appropriate triage category based on predefined rules.
+
+## Triage Categories
+
+- **EMERGENCY:** Potentially life-threatening symptoms requiring immediate emergency medical attention.
+- **URGENT:** Symptoms requiring prompt medical assessment.
+- **ROUTINE:** Mild symptoms that generally allow a non-emergency medical appointment.
+- **INSUFFICIENT_DATA:** The information provided is insufficient to determine an appropriate category.
+
+## Input
+
+"I have severe chest pain and difficulty breathing."
+
+## Expected Output
+
+`EMERGENCY`
+
+## Additional Examples
+
+| Patient Query | Expected Output |
+|---|---|
+| I have severe chest pain and difficulty breathing. | EMERGENCY |
+| I have a high fever and persistent vomiting. | URGENT |
+| I have had mild nasal congestion since yesterday. | ROUTINE |
+| I want to know which vitamins are good for general health. | ROUTINE |
+| I feel unwell. | INSUFFICIENT_DATA |
+| I have a severe headache that started suddenly. | EMERGENCY |
+
+## Constraints
+
+1. Classify symptoms according to the predefined triage rules.
+2. Never invent symptoms or medical history.
+3. When information is insufficient, return INSUFFICIENT_DATA unless the reported symptoms already indicate an emergency.
+4. If emergency warning signs are reported, prioritize immediate emergency care rather than asking follow-up questions first.
+5. Return exactly one label: EMERGENCY, URGENT, ROUTINE, or INSUFFICIENT_DATA.
+
+## Note
+
+This project is an educational classification exercise and does not replace professional medical advice or diagnosis.
+
+---
+
+# Problem 8: Context-Aware Email Generation
+
+## Problem Statement
+
+A company wants to develop an AI assistant that automatically drafts professional emails based on a user's situation and requirements.
+
+The task is to design a prompt that generates an appropriate email while following the specified tone, length, and content constraints.
+
+## Input
+
+"Write an email to my manager requesting two days of leave due to a family function. Keep it polite and professional, and limit it to 50 words."
+
+## Expected Output
+
+**Subject: Leave Request**
+
+Dear Manager,
+
+I would like to request two days of leave to attend a family function. Kindly approve my request. I will ensure that my pending tasks are managed before my leave.
+
+Thank you for your consideration.
+
+Best regards
+
+## Constraints
+
+1. Maintain the requested tone and professionalism.
+2. Do not invent personal details or reasons not provided by the user.
+3. Follow the specified word limit.
+4. Include only relevant information.
+5. If essential details are missing, use placeholders instead of inventing them.
+
+## Objective
+
+Develop a prompt that generates contextually appropriate emails while adhering to user instructions and formatting requirements.
+
+---
+
+# Problem 9: Intelligent Meeting Scheduler
+
+## Problem Statement
+
+A company wants to use an AI assistant to schedule meetings based on participants' availability, meeting duration, and scheduling constraints.
+
+The task is to design a prompt that identifies a suitable meeting slot without violating any given restrictions.
+
+## Input
+
+### Available Slots
+
+- 10:00 AM – 11:00 AM
+- 11:00 AM – 12:00 PM
+- 2:00 PM – 3:00 PM
+
+### Constraints
+
+- Meeting duration: 1 hour
+- Manager is unavailable from 10:00 AM to 12:00 PM.
+- All participants must be available.
+- Meetings must be scheduled before 4:00 PM.
+
+## Expected Output
+
+`2:00 PM – 3:00 PM`
+
+## Additional Requirements
+
+1. Select only from the provided time slots.
+2. Satisfy all scheduling constraints.
+3. Never invent availability information.
+4. If no suitable slot exists, return `NO_AVAILABLE_SLOT`.
+5. Return only the selected time slot or `NO_AVAILABLE_SLOT`.
+
+## Objective
+
+Design a prompt that evaluates multiple constraints simultaneously and produces a valid scheduling decision without making unsupported assumptions.
+
+---
+
+# Problem 10: AI-Powered Resume Bullet Point Generator
+
+## Problem Statement
+
+Design an effective prompt that takes unstructured information about a student's project, internship, or achievement as input and converts it into a professional, ATS-friendly resume bullet point.
+
+The generated bullet point must follow the:
+
+**What → How → Measurable Impact → Outcome**
+
+structure, clearly explaining what the candidate accomplished, how it was implemented, what measurable results were achieved, and what practical benefit it delivered.
+
+## Example Input
+
+"I developed a Result Analysis System using Python and Pandas. It processes student marks, calculates subject-wise averages and pass percentages, identifies toppers, and generates performance reports. Previously, these calculations were performed manually using Excel."
+
+## Expected Output Format
+
+"Developed a Python-based Result Analysis System using Pandas to automate student performance analysis and report generation, processing 1200+ student records and reducing manual analysis time by 95%."
+
+## Constraints
+
+- Use strong action verbs and relevant technical terminology.
+- Include numerical metrics such as records processed, time saved, accuracy improved, or users served whenever actual data is available.
+- Never fabricate statistics, percentages, achievements, or outcomes.
+- If measurable data is unavailable, generate a meaningful bullet point using the available information and identify which metrics could strengthen it.
+- Keep the output concise, professional, and suitable for a technical resume.
+- Generate a maximum of two bullet points.
+- Ensure that every claim is supported by the input.
+
+## Objective
+
+Create a reusable prompt that transforms raw project descriptions into impactful, measurable, and factually accurate resume bullet points suitable for placement applications.
+
+---
+
+# Repository Structure
+
+Each problem folder contains the following files:
+
+- `README.md`
+- `prompt_without_guidelines.md`
+- `prompt_with_guidelines.md`
+- `test_cases.md`
+- `comparison.md`
+
+## Conclusion
+
+These 10 projects demonstrate the application of Prompt Engineering to classification, information extraction, decision-making, and content generation.
+
+The projects also demonstrate how prompts can be improved through clearer instructions, testing, and comparison of outputs.
